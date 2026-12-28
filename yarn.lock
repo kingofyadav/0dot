@@ -486,9 +486,9 @@
   integrity sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==
 
 "@hono/node-server@^1.19.9 || ^2.0.5":
-  version "2.1.3"
-  resolved "https://registry.npmjs.org/@hono/node-server/-/node-server-2.1.3.tgz"
-  integrity sha512-TA//nWMqPhbfdfneACk6t5a9eqbS9lABEPyKn0/xZTah3H3U2XaVg85rJFl0/Fyit0I552YDHgXGVSf3GwqbUw==
+  version "2.2.0"
+  resolved "https://registry.yarnpkg.com/@hono/node-server/-/node-server-2.2.0.tgz#6651d4882778fdfd0fc13cf0176640cb9758bfc4"
+  integrity sha512-eRiJ2DMgLE5RPSUmU/MApJpXf5TqK3RnGdqXldPExzX/90FdXN4o92r4TDSXowMSEJ6HSNJB6XfBiuiGsqdP4g==
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"
